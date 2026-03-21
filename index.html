@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PHOTOROOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <img src="logo.png" class="logo">
+        <h1>PHOTOROOM</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li class="ativo">Fotos</li>
+            <li>Sobre</li>
+            <li>Contato</li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="filtros">
+            <input type="text" id="buscaNome" placeholder="Buscar por nome...">
+            <input type="date" id="buscaData">
+        </section>
+
+        <section class="upload">
+            <h2>Adicionar nova foto</h2>
+            <input type="file" id="inputImagem" accept="image/*">
+            <input type="text" id="inputNome" placeholder="Nome da foto">
+            <input type="date" id="inputData">
+            <button onclick="adicionarFoto()">Adicionar</button>
+        </section>
+
+        <section class="galeria">
+
+            <article class="foto" data-nome="praia" data-data="2019-09-10">
+                <img src="praia.jpg" onclick="abrirLightbox(this.src)">
+                <p>Praia - 10/09/2019</p>
+            </article>
+
+            <article class="foto" data-nome="aniversario" data-data="2024-02-20">
+                <img src="aniversario.jpg" onclick="abrirLightbox(this.src)">
+                <p>Aniversário - 20/02/2024</p>
+            </article>
+
+            <article class="foto" data-nome="viagem" data-data="2023-01-15">
+                <img src="viagem.jpg" onclick="abrirLightbox(this.src)">
+                <p>Viagem - 15/01/2023</p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>©2026 PHOTOROOM</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span onclick="fecharLightbox()">×</span>
+        <img id="imgGrande">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
