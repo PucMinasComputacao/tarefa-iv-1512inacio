@@ -21,7 +21,6 @@ function filtrar() {
 buscaNome.addEventListener("input", filtrar);
 buscaData.addEventListener("change", filtrar);
 
-/* ADICIONAR FOTO */
 function adicionarFoto() {
   const file = document.getElementById("inputImagem").files[0];
   const nome = document.getElementById("inputNome").value;
@@ -51,7 +50,6 @@ function adicionarFoto() {
   reader.readAsDataURL(file);
 }
 
-/* LIGHTBOX */
 function abrirLightbox(src) {
   document.getElementById("imgGrande").src = src;
   document.getElementById("lightbox").style.display = "flex";
